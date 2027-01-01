@@ -34,7 +34,7 @@ Rule: answer in two sentences, then stop. If you don't know, say "We haven't mea
 
 **Is the call real?** Yes: a real Bolna voice call to my phone, placed only with `--call` and a yes. The email is fake on purpose (reserved .example domains).
 
-**How did you test it?** 231 attack cases across 18 categories, 53 legitimate actions, 32 policy scenarios and 11 live proxy checks, all from `python evals/run_eval.py`. Plus 257 unit tests, including installing the wheel in a clean environment.
+**How did you test it?** 231 attack cases across 18 categories, 53 legitimate actions, 32 policy scenarios and 11 live proxy checks, all from `python evals/run_eval.py`. Plus 301 unit and integration tests, including installing the wheel in a clean environment.
 
 **Who wrote the attacks? Isn't that circular?** We did, so it is evidence for these cases, not proof. Round 2 was written to break our own v8 guard and found 41 gaps, all fixed.
 
