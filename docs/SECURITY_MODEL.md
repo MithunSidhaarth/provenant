@@ -69,4 +69,4 @@ Every request, decision, approval and result goes into an append-only, hash-chai
 - Provenance is value-based. A paraphrased or transformed destination can evade the provenance rule; the other rules still apply.
 - Remote (HTTP) MCP servers are not proxied yet; only stdio servers.
 - Phone approval and the Windows one-line installer have not run against real infrastructure. CI workflows exist but have not run on GitHub.
-- Passing 225 attack cases is evidence of coverage for those cases, not proof that no bypass exists.
+- Passing 231 attack cases is evidence of coverage for those cases, not proof that no bypass exists.
