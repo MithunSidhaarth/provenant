@@ -44,6 +44,10 @@
       "dest": "/dashboard/audit.html"
     },
     {
+      "src": "/writeup/?",
+      "dest": "/dashboard/writeup.html"
+    },
+    {
       "src": "/",
       "dest": "/dashboard/site.html"
     },

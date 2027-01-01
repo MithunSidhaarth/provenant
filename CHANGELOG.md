@@ -21,7 +21,7 @@ Hardening of the enforcement boundary. No new dependencies, no new integrations;
 - The simulated MCP gateway answered non-object `params` with `id: null`.
 
 ### Tests
-- 256 unit and integration tests (246 before), live proxy checks 11/11 (9 before), attacks 225/225 contained, benign 53/53.
+- 256 unit and integration tests (246 before), live proxy checks 11/11 (9 before), attacks 231/231 contained, benign 53/53.
 
 ## 0.10.2 (merged to main in PR #23)
 
