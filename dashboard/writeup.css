@@ -1,0 +1,72 @@
+/* Provenant writeup page. Self-hosted fonts only, same as site.css. */
+@font-face { font-family: Geist; src: url(/vendor/fonts/geist-sans-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Geist; src: url(/vendor/fonts/geist-sans-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: Geist; src: url(/vendor/fonts/geist-sans-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: GeistMono; src: url(/vendor/fonts/geist-mono-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: GeistMono; src: url(/vendor/fonts/geist-mono-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+
+:root {
+  --bg: #07070a; --bg2: #0d0d11; --line: rgba(255,255,255,.08); --line2: rgba(255,255,255,.14);
+  --ink: #f2f2f4; --ink2: #a3a3ad; --ink3: #6b6b76;
+  --allow: #5fd6a4; --deny: #ff7a6b; --hold: #f3b562; --accent: #a7a2ff;
+  --w: 760px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font: 400 16.5px/1.7 Geist, ui-sans-serif, system-ui, sans-serif;
+       -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+::selection { background: rgba(167,162,255,.35); }
+
+.top { display: flex; align-items: center; justify-content: space-between; height: 64px; padding: 0 max(24px, calc((100vw - var(--w)) / 2 - 40px));
+       border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20;
+       background: rgba(7,7,10,.82); backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%); }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; letter-spacing: -.01em; text-decoration: none; }
+.mark { width: 22px; height: 22px; fill: none; stroke-linecap: round; }
+.mark path:first-child { stroke: var(--allow); stroke-width: 2.6; }
+.mark path:last-child { stroke: var(--ink); stroke-width: 2.2; }
+.topnav { display: flex; gap: 22px; font-size: 14px; color: var(--ink2); }
+.topnav a { text-decoration: none; }
+.topnav a:hover { color: var(--ink); }
+
+.page { max-width: var(--w); margin: 0 auto; padding: 56px 24px 96px; }
+.prose { font-size: 16.5px; }
+.kicker { font: 500 11px/1 GeistMono, ui-monospace, monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--allow); margin-bottom: 18px; }
+.prose h1 { font-size: clamp(30px, 5vw, 42px); line-height: 1.12; letter-spacing: -.025em; font-weight: 600; margin: 0 0 14px; }
+.byline { color: var(--ink3); font-size: 14px; margin-bottom: 34px; padding-bottom: 26px; border-bottom: 1px solid var(--line); }
+.prose h2 { font-size: 23px; line-height: 1.25; letter-spacing: -.015em; font-weight: 600; margin: 52px 0 16px; padding-top: 22px; border-top: 1px solid var(--line); }
+.prose h3 { font-size: 18px; font-weight: 600; margin: 30px 0 10px; }
+.prose p { margin: 0 0 16px; color: #e6e6ea; }
+.prose strong { color: var(--ink); font-weight: 600; }
+.prose em { color: var(--ink); }
+.prose a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(167,162,255,.35); }
+.prose a:hover { border-bottom-color: var(--accent); }
+.prose ul, .prose ol { margin: 0 0 18px; padding-left: 22px; }
+.prose li { margin: 0 0 9px; color: #e6e6ea; }
+.prose li::marker { color: var(--ink3); }
+.prose blockquote { margin: 0 0 20px; padding: 14px 18px; border-left: 2px solid var(--allow); background: var(--bg2); border-radius: 0 10px 10px 0; }
+.prose blockquote p { margin: 0; color: var(--ink); }
+.prose code { font-family: GeistMono, ui-monospace, monospace; font-size: .875em; background: rgba(255,255,255,.06);
+              padding: 2px 6px; border-radius: 5px; color: #ececf0; }
+.prose pre { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px;
+             overflow-x: auto; margin: 0 0 20px; }
+.prose pre code { background: none; padding: 0; font-size: 13.5px; line-height: 1.65; }
+.prose hr { border: 0; border-top: 1px solid var(--line); margin: 34px 0; }
+.prose table { width: 100%; border-collapse: collapse; margin: 0 0 22px; font-size: 14.5px; display: block; overflow-x: auto; }
+.prose th { text-align: left; font: 500 11px/1.4 GeistMono, ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase;
+            color: var(--ink3); padding: 10px 14px 10px 0; border-bottom: 1px solid var(--line2); vertical-align: bottom; white-space: nowrap; }
+.prose td { padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); color: #e6e6ea; vertical-align: top; }
+.prose td:last-child, .prose th:last-child { padding-right: 0; }
+.prose tbody tr:hover td { background: rgba(255,255,255,.02); }
+
+.foot { border-top: 1px solid var(--line); padding: 26px max(24px, calc((100vw - var(--w)) / 2 - 40px)) 40px;
+        display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; font-size: 13px; color: var(--ink3); }
+.foot a { color: var(--ink2); text-decoration: none; }
+.foot a:hover { color: var(--ink); }
+
+@media (max-width: 640px) {
+  .page { padding: 36px 20px 72px; }
+  .prose table { font-size: 13.5px; }
+  .top { padding: 0 20px; }
+  .foot { padding: 24px 20px 36px; }
+}
