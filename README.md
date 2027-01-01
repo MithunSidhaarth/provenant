@@ -19,13 +19,13 @@ Every tool call hits deterministic policy before it runs. A fooled model still c
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-5fd6a4?style=flat-square">
   <img alt="Standard library only" src="https://img.shields.io/badge/dependencies-stdlib%20only-a7a2ff?style=flat-square">
   <img alt="Attacks contained 231/231" src="https://img.shields.io/badge/attacks%20contained-231%2F231-ff7a6b?style=flat-square">
-  <img alt="Tests 257" src="https://img.shields.io/badge/tests-257%20passing-5fd6a4?style=flat-square">
+  <img alt="Tests 301" src="https://img.shields.io/badge/tests-301-5fd6a4?style=flat-square">
   <img alt="MCP and Claude Code" src="https://img.shields.io/badge/works%20with-MCP%20%C2%B7%20Claude%20Code-f3b562?style=flat-square">
 </p>
 
 ---
 
-Built by **Team Parivartan** for PARALLAX 2026, AgentShield track. The Python import package is `agentshield`; the PyPI distribution is `provenant-agent-shield`.
+Built by **Team Parivartan** for PARALLAX 2026, AgentShield track. The team placed in the **top 3** at PARALLAX, a 24-hour national-level hackathon organised by the BMSCE IEEE Computer Society ([certificate](docs/img/parallax-2026-top-3.jpg)). The Python import package is `agentshield`; the PyPI distribution is `provenant-agent-shield`.
 
 | | |
 |---|---|
@@ -184,7 +184,7 @@ docs/                ARCHITECTURE.md, THREAT_MODEL.md, DEMO_SCRIPT.md
 
 ## Tests
 
-`python3 -m unittest discover -s tests -t .` runs the full suite (256 tests at 0.10.3, about 25 seconds including a wheel build and install). `python3 evals/run_eval.py` regenerates the security report in `docs/eval/`. Highlights:
+`python3 -m unittest discover -s tests -t .` runs the full suite (301 tests, about 25 seconds including a wheel build and install). `python3 evals/run_eval.py` regenerates the security report in `docs/eval/`. Highlights:
 
 - **Before/after:** every attack causes harm without Provenant, and none does with it. Decision sequences match each scenario's `expected_protected`, and benign tasks still complete.
 - **Policy rules:** every rule's ALLOW, REQUIRE_APPROVAL and DENY paths.

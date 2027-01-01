@@ -7,7 +7,7 @@ Who does what: P1 opens (problem and use case), P2 explains the architecture, P3
 ```powershell
 cd D:\AUTO\provenant
 git pull
-test.bat                                   # expect: OK, 257 tests
+test.bat                                   # expect: OK, 301 tests
 provenant --version                        # expect: provenant 0.10.2
 provenant verify                           # expect: Enforcement verified
 provenant mail setup                       # API key + your phone (+91...). Trial account: verify the number in Bolna first
